@@ -52,6 +52,8 @@ What to tell the user, depending on what you found:
 
 Which Mac app it is matters. If `/Applications/Tailscale.app/Contents/_MASReceipt` exists, it's the Mac App Store version. That version can't run `tailscale ssh`, and Apple's sandbox limits which files it can send.
 
+Updating it differs too. `tailscale update` doesn't work on either Mac app, and on the App Store version even `--dry-run` opens the App Store. The App Store version updates through the App Store or a user-run `sudo mas upgrade 1475387142`; the standalone one through the menu bar app's Check for Updates. Both need the user at the keyboard unless the Mac has passwordless sudo, so don't promise a remote update. To check, read `AutoUpdate` in `tailscale debug prefs`, then compare `tailscale version` with `tailscale version --upstream`: Macs set to apply updates automatically have still lagged.
+
 ## Optional: the admin CLI
 
 `tailscale-pp-cli` is a separate, open-source command-line tool for Tailscale's admin API, published in the [Printing Press library](https://github.com/mvanhorn/printing-press-library/tree/main/library/cloud/tailscale). It isn't made by Tailscale either. With it, the agent can approve a route or exit node, add a Taildrive rule, check sign-in expiry for every device, revoke a pending share, and give an always-on app a stable name (Tailscale Services, see [links-not-localhost.md](references/links-not-localhost.md)), with a plan before anything changes. Install it when a recipe needs an admin step and the user would rather the agent did it.
