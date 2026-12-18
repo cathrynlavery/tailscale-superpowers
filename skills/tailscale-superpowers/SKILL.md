@@ -1,6 +1,6 @@
 ---
 name: tailscale-superpowers
-description: Tailscale workflows for personal Macs/devices with safety tiers. Use when routing traffic through home, sending files, fixing or setting up a Mac remotely, sharing localhost, replacing localhost links with tailnet links (tailnet-url, localhost hook), checking slow/offline machines, coordinating agents, reaching printers/NAS, granting scoped contractor access, getting files someone else shares, checking who can reach your devices, using one-word shortcuts, clipboard handoff, or optional tailscale-pp-cli admin actions.
+description: Tailscale workflows for personal Macs/devices with safety tiers. Use when routing traffic through home, sending files, fixing or setting up a Mac remotely, sharing localhost, replacing localhost links with tailnet links (tailnet-url, localhost hook), checking slow/offline machines, coordinating agents or setting up the Agent Tincan relay, reaching printers/NAS, granting scoped contractor access, getting files someone else shares, checking who can reach your devices, using one-word shortcuts, clipboard handoff, or optional tailscale-pp-cli admin actions.
 license: MIT
 ---
 
@@ -96,7 +96,7 @@ browser that can resolve the MagicDNS name (LRN-20261011-SILVERFO0F7B3E58C1).
 - [links-not-localhost.md](references/links-not-localhost.md): make agents give tailnet links instead of localhost, with a script, a hook, and optional stable names.
 - [public-demo.md](references/public-demo.md): share a local site publicly for a demo, then turn it off.
 - [is-it-online.md](references/is-it-online.md): is my other Mac online, and why is it slow?
-- [agents-talk.md](references/agents-talk.md): let agents on different machines ask each other for help.
+- [agents-talk.md](references/agents-talk.md): let agents on different machines ask each other for help, and set up the Agent Tincan relay step by step ("set up Agent Tincan").
 - [check-all-macs.md](references/check-all-macs.md): check every device at once, with how it's connected and when its sign-in expires.
 - [see-the-screen.md](references/see-the-screen.md): see and control your home Mac's screen with Screen Sharing, and list every tailnet Mac in Screen Sharing or Screens 5.
 - [agents-from-phone.md](references/agents-from-phone.md): check on an agent running on your home Mac from your phone.
